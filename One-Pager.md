@@ -60,3 +60,33 @@
 	- Can place anywhere
 	- Connect with each other
 	- Interact with each other and the world
+
+# Concepts
+
+## Concept 1
+Space game which involves slinging a satellite using the planets’ gravitational pull
+- Worm holes can teleport the satellite
+
+## Concept 2
+https://www.youtube.com/watch?v=g96--rkJqcQ
+take this, but then replace the laser with a bouncing ball
+extra mechanics we could add:
+- global level gravity that affects the ball while it's going through its path
+- black holes that suck in the balls
+- bouncy pads
+- portals
+
+![BallReflectionConcept Level 1](https://user-images.githubusercontent.com/22576047/165329638-c5672652-be6f-4693-b6d7-3518d3829390.png)
+![BallReflectionConcept Level 2](https://user-images.githubusercontent.com/22576047/165329658-04ac4ecd-ad6a-47cd-9dc6-c604ae84a463.png)
+![BallReflectionConcept Level 3](https://user-images.githubusercontent.com/22576047/165329665-06fb6d4c-48a3-4adf-8468-1a96ad602ec6.png)
+![BallReflectionConcept Level 4](https://user-images.githubusercontent.com/22576047/165329668-104d1bb4-aec1-49f5-b115-2404cab80cf4.png)
+![BallReflectionConcept Level 5](https://user-images.githubusercontent.com/22576047/165329739-bdc4e6a2-e95f-4f65-959b-8af0d668850f.png)
+
+# Chosen concept
+*Describe / show your choosen game concept*
+
+# Target Group
+*Describe / explain your target group*
+
+# Unique Selling Point (USP)
+*What makes your Physics-based puzzle Game different and why should consumers buy it? Describe this in one sentence.*
