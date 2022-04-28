@@ -98,12 +98,12 @@ We chose concept 3, because it seemed the most fun, as well as fitting the best 
 
 # Target Group
 Our target group is high schoolers. Currently this has come from our research about high schoolers:
-Age: 14-18
-Budget: 230 euro's per month, on average
-Weaknesses: short concentration span
-Strengths: a lot of energy
-Likes and wants: free time, pass school, play games, hang out, stickers, activism
-Dislikes: learning without interactivity, unclear explanations, homework
+- Age: 14-18
+- Budget: 230 euro's per month, on average
+- Weaknesses: short concentration span
+- Strengths: a lot of energy
+- Likes and wants: free time, pass school, play games, hang out, stickers, activism
+- Dislikes: learning without interactivity, unclear explanations, homework
 
 # Unique Selling Point (USP)
 Because our game also teaches the players how certain molecules are formed as well as what atoms are inside what molecules.
