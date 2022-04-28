@@ -82,11 +82,28 @@ extra mechanics we could add:
 ![BallReflectionConcept Level 4](https://user-images.githubusercontent.com/22576047/165329668-104d1bb4-aec1-49f5-b115-2404cab80cf4.png)
 ![BallReflectionConcept Level 5](https://user-images.githubusercontent.com/22576047/165329739-bdc4e6a2-e95f-4f65-959b-8af0d668850f.png)
 
+
+## Concept 3
+A game where you shoot atoms into other atoms to create molecules.
+Mechanics:
+- atoms always move with time
+- time stops if the player stops
+- a list of molecules the player has to make
+- if the player adds to many atoms to a molecule, the molecule is ruined
+- too many ruined molecules lead to a fail state
+
+
 # Chosen concept
-*Describe / show your choosen game concept*
+We chose concept 3, because it seemed the most fun, as well as fitting the best with our target audience
 
 # Target Group
-*Describe / explain your target group*
+Our target group is high schoolers. Currently this has come from our research about high schoolers:
+Age: 14-18
+Budget: 230 euro's per month, on average
+Weaknesses: short concentration span
+Strengths: a lot of energy
+Likes and wants: free time, pass school, play games, hang out, stickers, activism
+Dislikes: learning without interactivity, unclear explanations, homework
 
 # Unique Selling Point (USP)
-*What makes your Physics-based puzzle Game different and why should consumers buy it? Describe this in one sentence.*
+Because our game also teaches the players how certain molecules are formed as well as what atoms are inside what molecules.
