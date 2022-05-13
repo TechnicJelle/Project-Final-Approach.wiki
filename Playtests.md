@@ -130,4 +130,95 @@ Is the winner predictable?	No winner
 Are players involved until the end? (or did some players drop out early in the game)	yes
 Do you have any other comments or remarks?
 
+# Play test form - Paul-Maikel
+Make sure your (paper) prototype is ready. Without a prototype, you cannot participate in the Play 
+Test session.
+As a team, play another team’s game and analyse and test their game.
+Use the table below, fill out every row.
+Name of the game: Molecats
+Number of players: 1
+Time played: 3 minutes
+Played by: Paul-Maikel van Barele
+Game Analysis
+What do you like about it? What would you change?
+Theme & Narrative Cats are cool
+Objectives/Goals Making molecules Have the ability to make any 
+molecule combination
+Rules/Mechanics
+Player Interaction Click and drag felt appropriate
+Graphics & Sound Fitting for the game
+Electronic features
+Target Audience
+General Questions
+What challenges did you face?
+How did you overcome them?
+The whole game felt a bit unfinished and crashed
+Do you find the game difficult 
+or easy to play?
+Easy
+Would you say the game is fun 
+to play?
+Yes, the most fun is just watching the Molecats
+Do you think the game is fair? No, you can’t win right now
+Is it fun to play this game more 
+than once?
+Yes
+What did you find surprising in 
+this game?
+The crashing
+Is the winner predictable? Yes
+Are players involved until the 
+end? (or did some players drop
+out early in the game)
+All players are involved until the end
+Do you have any other comments or remarks?
 
+# Play test form - Benjamin
+Make sure your (paper) prototype is ready. Without a prototype, you cannot participate in the Play 
+Test session.
+As a team, play another team’s game and analyse and test their game.
+Use the table below, fill out every row.
+Name of the game: Catoms
+Number of players: 1
+Time played: 3 min
+Played by: Benjamin
+Game Analysis
+What do you like about it? What would you change?
+Theme & Narrative It’s cute and looks nice I find the theme a bit boring
+Objectives/Goals It’s fun to get the right 
+combination
+It’s a bit too easy
+Rules/Mechanics It’s satisfying to shoot the 
+catoms
+It’s a bit repetitive
+Player Interaction - -
+Graphics & Sound The music is relaxing -
+Electronic features - -
+Target Audience I think some friends could be 
+interested 
+It wouldn’t fit everyone in 
+highschool
+General Questions
+What challenges did you face?
+How did you overcome them?
+There are less of some catoms so sometimes you have to wait to 
+do the right combinations
+Do you find the game difficult 
+or easy to play?
+easy
+Would you say the game is fun 
+to play?
+A little bit
+Do you think the game is fair? yes
+Is it fun to play this game more 
+than once?
+Maybe but not more then twice
+What did you find surprising in 
+this game?
+The colliding works well
+Is the winner predictable? yes
+Are players involved until the 
+end? (or did some players drop
+out early in the game)
+yes
+Do you have any other comments or remarks? 
